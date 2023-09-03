@@ -1,6 +1,6 @@
 <p>The goal of this project is build a mobile app that have access to multiple rainfall forecasting models distributed within a given geographical region. Given the user's location, the app queries the nearest model and presents the user with a forecasting of the railfall situation in a short perioed ahead. 
 
-# Diagrama de Tabelas
+# Database diagrama
 
 Abaixo o diagrama correspondente as tabelas presentes no banco
 
