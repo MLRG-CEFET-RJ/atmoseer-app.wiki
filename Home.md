@@ -1,6 +1,4 @@
-# Organização do Projeto
-
-## Diagrama de Tabelas
+# Diagrama de Tabelas
 
 Abaixo o diagrama correspondente as tabelas presentes no banco
 
