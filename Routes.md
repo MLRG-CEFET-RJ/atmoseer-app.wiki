@@ -15,6 +15,8 @@ Exemplo de Corpo da Requisição POST:
   }
 }
 
+*sugestão de programa para testar a rota: insomnia
+
 ## Integração com Previsão Meteorológica
 O código integra um script Python para previsão meteorológica. Quando a estação mais próxima é determinada, o código inicia um processo filho para executar o script Python predict_oc.py, passando a estação como argumento. O resultado da execução é enviado de volta para o frontend como resposta à requisição.
 
