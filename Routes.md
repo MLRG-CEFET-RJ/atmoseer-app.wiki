@@ -24,7 +24,7 @@ A função [SeletorDeEstação](https://github.com/MLRG-CEFET-RJ/atmoseer-app/bl
 ## current snapshot
 
 Com o servidor backend ligado, (No diretório atmoseer-app\backend, aplicar o comando > node app.js) enviar uma requisição POST para a rota /predict conforme o Modelo de dados da requisição POST descrito acima.
-Ao seguir esses passos, quando a rota chama o script predict_oc.py, o mesmo apresenta um erro nos dados passados por parâmetro como mostra a foto abaixo:
+Ao seguir esses passos, quando a rota chama o script predict_oc.py, o mesmo apresenta um erro nos dados passados por parâmetro para a função OrdinalClassifier como mostra a foto abaixo:
 
 ![](https://github.com/MLRG-CEFET-RJ/atmoseer-app/blob/4daf1b12a6afb8c08dfcb21e57f87238cb13ee2f/data/MicrosoftTeams-image.png)
 
